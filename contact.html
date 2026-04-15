@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Rwanda Student Book Exchange for help, inquiries, or partnerships.">
+  <title>Rwanda Student Book Exchange | Contact</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact">
+  <header class="site-header"><div class="container header-shell"><img src="images/logo.jfif" alt="">
+    <a class="brand" href="index.html"><span class="brand-text"><strong>Rwanda Student Book Exchange</strong><small>Affordable books for every student</small></span></a><button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">How It Works</a><a href="shop.html">Shop</a><a href="sell.html">Sell a Book</a><a class="active" href="contact.html">Contact</a><a href="blog.html">Blog</a></nav><div class="header-actions"><button class="theme-toggle" type="button">Dark Mode</button><button class="cart-button" type="button" data-open-cart>Cart <span class="cart-count">0</span></button></div></div></header>
+
+  <main>
+    <section class="page-hero"><div class="container narrow"><p class="eyebrow">Contact us</p><h1>Reach the team for support, ideas, or partnership opportunities.</h1><p class="lead">The contact page includes a simple validated form for user messages.</p></div></section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <article class="content-card">
+          <h2>Send a message</h2>
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div><label for="contact-name">Full name</label><input id="contact-name" type="text" required><small class="error-message"></small></div>
+              <div><label for="contact-email">Email address</label><input id="contact-email" type="email" required><small class="error-message"></small></div>
+            </div>
+            <div><label for="contact-subject">Subject</label><input id="contact-subject" type="text" required><small class="error-message"></small></div>
+            <div><label for="contact-message">Message</label><textarea id="contact-message" rows="6" required></textarea><small class="error-message"></small></div>
+            <button class="button button-primary" type="submit">Send Message</button>
+            <p class="form-feedback" id="contactFeedback" aria-live="polite"></p>
+          </form>
+        </article>
+
+        <aside class="content-card">
+          <h2>Office details</h2>
+          <p><strong>Email:</strong> support@rsbe.rw</p>
+          <p><strong>Phone:</strong> +250 788 123 456</p>
+          <p><strong>Location:</strong> Kigali, Rwanda</p>
+          <p><strong>Hours:</strong> Monday to Friday, 8:00 AM - 5:00 PM</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><h3>Rwanda Student Book Exchange</h3><p>A simple student marketplace for second-hand books and school materials in Rwanda.</p></div><div><h4>Quick links</h4><a href="services.html">How It Works</a><a href="shop.html">Shop</a><a href="sell.html">Sell a Book</a><a href="contact.html">Contact</a></div><div><h4>Contact</h4><p>Kigali, Rwanda</p><p>support@rsbe.rw</p><p>+250 788 123 456</p></div></div><div class="container footer-bottom"><p>&copy; <span class="year-placeholder"></span> Rwanda Student Book Exchange. All rights reserved.</p></div></footer>
+  <div class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="cart-panel"><div class="cart-header"><h2>Your Cart</h2><button class="cart-close" type="button" aria-label="Close cart">&times;</button></div><div class="cart-items"></div><div class="cart-footer"><p>Total: <strong class="cart-total">RWF 0</strong></p><button class="button button-secondary clear-cart" type="button">Clear Cart</button></div></div></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

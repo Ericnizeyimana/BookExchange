@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sell your used books and materials on Rwanda Student Book Exchange.">
+  <title>Rwanda Student Book Exchange | Sell a Book</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="sell">
+  <header class="site-header"><div class="container header-shell"><img src="images/logo.jfif" alt="Rwanda Student Book Exchange Logo"><a class="brand" href="index.html"><span class="brand-text"><strong>Rwanda Student Book Exchange</strong><small>Affordable books for every student</small></span></a><button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">How It Works</a><a href="shop.html">Shop</a><a class="active" href="sell.html">Sell a Book</a><a href="contact.html">Contact</a><a href="blog.html">Blog</a></nav><div class="header-actions"><button class="theme-toggle" type="button">Dark Mode</button><button class="cart-button" type="button" data-open-cart>Cart <span class="cart-count">0</span></button></div></div></header>
+
+  <main>
+    <section class="page-hero"><div class="container narrow"><p class="eyebrow">Sell your book</p><h1>List your academic materials with clear details and fair pricing.</h1><p class="lead">This validated form helps students provide the right information before listing a book or school item for sale.</p></div></section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <article class="content-card">
+          <h2>Seller form</h2>
+          <form id="sellForm" novalidate>
+            <div class="form-grid">
+              <div><label for="seller-name">Full name</label><input id="seller-name" type="text" required><small class="error-message"></small></div>
+              <div><label for="seller-email">Email address</label><input id="seller-email" type="email" required><small class="error-message"></small></div>
+            </div>
+            <div class="form-grid">
+              <div><label for="book-title">Book or item title</label><input id="book-title" type="text" required><small class="error-message"></small></div>
+              <div><label for="price">Price (RWF)</label><input id="price" type="number" min="1000" required><small class="error-message"></small></div>
+            </div>
+            <div class="form-grid">
+              <div><label for="condition">Condition</label><select id="condition" required><option value="">Select condition</option><option value="New">New</option><option value="Used">Used</option></select><small class="error-message"></small></div>
+              <div><label for="category">Category</label><select id="category" required><option value="">Select category</option><option>Textbook</option><option>Revision Guide</option><option>School Material</option><option>Language Book</option></select><small class="error-message"></small></div>
+            </div>
+            <div><label for="description">Short description</label><textarea id="description" rows="5" required></textarea><small class="error-message"></small></div>
+            <button class="button button-primary" type="submit">Submit Listing</button>
+            <p class="form-feedback" id="sellFeedback" aria-live="polite"></p>
+          </form>
+        </article>
+
+        <aside class="content-card">
+          <h2>Tips for sellers</h2>
+          <ul class="list">
+            <li>Use the correct condition for your item.</li>
+            <li>Set a realistic student-friendly price.</li>
+            <li>Describe missing pages or marks honestly.</li>
+            <li>Provide clear contact details for follow-up.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><h3>Rwanda Student Book Exchange</h3><p>A simple student marketplace for second-hand books and school materials in Rwanda.</p></div><div><h4>Quick links</h4><a href="services.html">How It Works</a><a href="shop.html">Shop</a><a href="sell.html">Sell a Book</a><a href="contact.html">Contact</a></div><div><h4>Contact</h4><p>Kigali, Rwanda</p><p>support@rsbe.rw</p><p>+250 788 123 456</p></div></div><div class="container footer-bottom"><p>&copy; <span class="year-placeholder"></span> Rwanda Student Book Exchange. All rights reserved.</p></div></footer>
+  <div class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="cart-panel"><div class="cart-header"><h2>Your Cart</h2><button class="cart-close" type="button" aria-label="Close cart">&times;</button></div><div class="cart-items"></div><div class="cart-footer"><p>Total: <strong class="cart-total">RWF 0</strong></p><button class="button button-secondary clear-cart" type="button">Clear Cart</button></div></div></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
